@@ -94,6 +94,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [BulkPublish MCP](https://github.com/azeemkafridi/bulkpublish-api) - MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.
 - [Discord MCP](https://github.com/v-3/discordmcp) - MCP server for Discord bot operations and messaging.
 - [Microsoft Teams MCP](https://github.com/InditexTech/mcp-teams-server) - MCP server for reading, posting, and replying to Microsoft Teams messages.
+- [Poptin MCP](https://developers.poptin.com/docs/mcp) - Hosted MCP server for drafting email campaigns, reviewing popup and signup form performance, and building audience segments in Poptin.
 - [Slack MCP](https://github.com/korotovsky/slack-mcp-server) - MCP server for Slack workspaces, including channels, DMs, threads, and search.
 - [Twilio MCP](https://github.com/twilio-labs/mcp) - MCP server for Twilio SMS and communication APIs.
 
@@ -101,6 +102,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Official MCP server for the Brave Search API.
 - [Browserbase MCP](https://github.com/browserbase/mcp-server-browserbase) - MCP server for cloud browser sessions and web automation.
+- [CheapCarRent](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp) - Read-only MCP server for searching rental cars and listing pickup cities and airports over Streamable HTTP at https://cheapcarent.com/mcp.
 - [Exa MCP](https://github.com/exa-labs/exa-mcp-server) - MCP server for Exa neural search — semantic web search for AI.
 - [Fetch MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - Official MCP server for fetching and parsing web content.
 - [Firecrawl MCP](https://github.com/mendableai/firecrawl-mcp-server) - MCP server for Firecrawl web scraping and crawling.
@@ -128,6 +130,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 - [BigQuery MCP](https://github.com/LucasHild/mcp-server-bigquery) - MCP server for Google BigQuery queries and dataset management.
 - [Databricks MCP](https://github.com/databrickslabs/mcp) - MCP servers from Databricks Labs for working with Databricks workspaces.
+- [Datacircle MCP](https://datacircle.dev) - Open MCP server, no key, that lists GTM APIs and searches their plans at api.datacircle.dev/mcp.
 - [Invokely MCP connector](https://github.com/estevecastells/invokely-mcp-connector) - Local stdio MCP connector for querying official statistics through Invokely's hosted service.
 - [Jupyter MCP](https://github.com/datalayer/jupyter-mcp-server) - MCP server for Jupyter notebook execution.
 - [Snowflake MCP](https://github.com/datawiz168/mcp-snowflake-service) - MCP server for Snowflake data warehouse operations.
@@ -135,6 +138,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Productivity
 
 - [Apple Notes MCP](https://github.com/sirmews/apple-notes-mcp) - MCP server for reading and searching Apple Notes.
+- [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Hosted MCP server for AI-moderated voice interviews with your own customers, at https://api.hifrank.ai/mcp (OAuth).
 - [Genaya Connect](https://developer.genaya.com/mcp) - Hosted MCP server (`https://api.genaya.com/mcp`, OAuth 2.1) for Genaya, an operations app for service businesses, that answers questions about appointments, clients, invoices, calls and tasks and prepares changes that run only after the member confirms them.
 - [Google Calendar MCP](https://github.com/nspady/google-calendar-mcp) - MCP server for Google Calendar events and scheduling.
 - [NotFair Google Ads MCP](https://github.com/nowork-studio/toprank) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose performance, recommend optimizations, and execute approved changes via the Google Ads API with a built-in human-approval gate.
@@ -151,6 +155,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Design & 3D
 
 - [Blender MCP](https://github.com/ahujasid/mcp-for-blender) - Community plugin for controlling Blender 3D with any LLM.
+- [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) - Free, source-available MCP server and agent skill that drives headless Blender to model, render and check parametric parts from plain-English specs, with STL and glTF export.
 - [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) - Provides Figma layout information to AI coding agents.
 - [Figma MCP](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server) - Figma's official MCP server for bringing design context into coding agents.
 
