@@ -96,6 +96,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Microsoft Teams MCP](https://github.com/InditexTech/mcp-teams-server) - MCP server for reading, posting, and replying to Microsoft Teams messages.
 - [Poptin MCP](https://developers.poptin.com/docs/mcp) - Hosted MCP server for drafting email campaigns, reviewing popup and signup form performance, and building audience segments in Poptin.
 - [Slack MCP](https://github.com/korotovsky/slack-mcp-server) - MCP server for Slack workspaces, including channels, DMs, threads, and search.
+- [Transformer.gg](https://transformer.gg/?utm_source=rohianon&utm_medium=referral&utm_campaign=backlinks&utm_content=listing) - Hosted MCP server for booking sponsored posts from X creators, at https://transformer.gg/mcp.
 - [Twilio MCP](https://github.com/twilio-labs/mcp) - MCP server for Twilio SMS and communication APIs.
 
 ## Search & Web
