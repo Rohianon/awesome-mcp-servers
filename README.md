@@ -128,6 +128,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Data & Analytics
 
+- [Adspy](https://www.adspy.sh/) - Hosted MCP server for Claude, Claude Code and Codex that researches brands' public Meta and Google ads and organic TikTok, YouTube and Instagram posts, with counts and dates.
 - [BigQuery MCP](https://github.com/LucasHild/mcp-server-bigquery) - MCP server for Google BigQuery queries and dataset management.
 - [Databricks MCP](https://github.com/databrickslabs/mcp) - MCP servers from Databricks Labs for working with Databricks workspaces.
 - [Datacircle MCP](https://datacircle.dev) - Open MCP server, no key, that lists GTM APIs and searches their plans at api.datacircle.dev/mcp.
