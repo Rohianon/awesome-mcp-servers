@@ -151,6 +151,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Cloudinary MCP](https://github.com/cloudinary/mcp-servers) - MCP servers for Cloudinary image and video management.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first CLI and MCP toolkit for composing, editing, generating, transcribing, and assembling videos from editable timelines.
 
+- [ViralForge](https://github.com/fendouai/ViralForge) - Analyze local video structure and export editable VFML projects through a local stdio MCP server.
 ## Design & 3D
 
 - [Blender MCP](https://github.com/ahujasid/mcp-for-blender) - Community plugin for controlling Blender 3D with any LLM.
