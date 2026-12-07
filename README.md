@@ -81,6 +81,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Developer Tools
 
 - [Agent QA](https://github.com/vostride/agent-qa) - MCP tools to author, run, and inspect natural-language web, Android, and iOS tests, with source available under FSL-1.1-ALv2.
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform desktop mascot engine in Rust whose local stdio MCP server lets coding agents trigger pet reactions, speech bubbles, toys, and herds of up to eight pets.
 - [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Official MCP server for local filesystem operations.
 - [Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git) - Official MCP server for Git repository operations.
 - [GitHub MCP](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repos, issues, PRs, and code search.
