@@ -133,7 +133,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Datacircle MCP](https://datacircle.dev) - Open MCP server, no key, that lists GTM APIs and searches their plans at api.datacircle.dev/mcp.
 - [Invokely MCP connector](https://github.com/estevecastells/invokely-mcp-connector) - Local stdio MCP connector for querying official statistics through Invokely's hosted service.
 - [Jupyter MCP](https://github.com/datalayer/jupyter-mcp-server) - MCP server for Jupyter notebook execution.
-- [Pipeyield](https://pipeyield.com/claude) - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding.
+- [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=rohianon) - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding.
 - [Snowflake MCP](https://github.com/datawiz168/mcp-snowflake-service) - MCP server for Snowflake data warehouse operations.
 
 ## Productivity
