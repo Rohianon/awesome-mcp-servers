@@ -124,6 +124,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian) - MCP server for Obsidian vaults via the Local REST API plugin.
 - [Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp) - MCP server for Pinecone vector search.
 - [Qdrant MCP](https://github.com/qdrant/mcp-server-qdrant) - MCP server for Qdrant vector database operations.
+- [Ultra](https://github.com/ultramcp/ultra-plugins) - Hosted remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards within that person's workspace permissions.
 - [Weaviate MCP](https://github.com/weaviate/mcp-server-weaviate) - MCP server for Weaviate vector search engine.
 
 ## Data & Analytics
