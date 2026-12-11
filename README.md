@@ -166,6 +166,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) - Provides Figma layout information to AI coding agents.
 - [Figma MCP](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server) - Figma's official MCP server for bringing design context into coding agents.
 - [Kite](https://kite.new/) - Hosted design MCP server (OAuth) that lets agents create and edit frames, text, components and auto layout on a canvas your team edits live.
+- [ThreeNative Asset MCP](https://github.com/ThreeNativeHQ/threenative-asset-mcp) - Experimental MCP server for AI agents to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB.
 
 ## Finance & Payments
 
