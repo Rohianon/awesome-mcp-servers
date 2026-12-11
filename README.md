@@ -26,6 +26,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Clients & Hosts](#clients--hosts)
 - [Gateways & Registries](#gateways--registries)
 - [Testing & Debugging](#testing--debugging)
+- [Security](#security)
 - [Tutorials & Guides](#tutorials--guides)
 - [Community](#community)
 - [Support](#support)
@@ -89,6 +90,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Linear MCP](https://linear.app/docs/mcp) - Linear's official hosted MCP server for issue tracking and project management.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's MCP server for browser automation with Playwright.
 - [Postman MCP](https://github.com/postmanlabs/postman-mcp-server) - MCP server for Postman API testing and collections.
+- [Shopify Dev MCP](https://shopify.dev/docs/api/ai-toolkit) - Shopify's official local MCP server that gives coding agents Shopify docs, API schemas and code validation.
 
 ## Communication
 
@@ -147,16 +149,19 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Productivity
 
 - [Apple Notes MCP](https://github.com/sirmews/apple-notes-mcp) - MCP server for reading and searching Apple Notes.
+- [Atlassian MCP](https://github.com/atlassian/atlassian-mcp-server) - Atlassian's official remote MCP server for Jira, Confluence, Jira Service Management, Bitbucket and Compass.
 - [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) - Official hosted MCP server for managing events, attendees, registrations, agendas, check-ins and payments on Eventtia, at https://connect-mcp.eventtia.com/mcp (OAuth).
 - [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Hosted MCP server for AI-moderated voice interviews with your own customers, at https://api.hifrank.ai/mcp (OAuth).
 - [Genaya Connect](https://developer.genaya.com/mcp) - Hosted MCP server (`https://api.genaya.com/mcp`, OAuth 2.1) for Genaya, an operations app for service businesses, that answers questions about appointments, clients, invoices, calls and tasks and prepares changes that run only after the member confirms them.
 - [Google Calendar MCP](https://github.com/nspady/google-calendar-mcp) - MCP server for Google Calendar events and scheduling.
+- [HubSpot MCP](https://developers.hubspot.com/ai-tools/mcp) - HubSpot's official MCP servers: a hosted server for reading and writing CRM records within each user's permissions, and a local developer server for building HubSpot apps.
 - [NotFair Google Ads MCP](https://github.com/nowork-studio/toprank) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose performance, recommend optimizations, and execute approved changes via the Google Ads API with a built-in human-approval gate.
 - [Notion MCP](https://github.com/makenotion/notion-mcp-server) - Notion's official MCP server for pages, databases, and search.
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) - Hosted MCP server for issues, projects, sprints, docs and files with workspace-scoped OAuth.
 - [Process Street MCP Server](https://github.com/process-street/process-street-mcp) - Official hosted MCP server for accessing Process Street workflows, tasks, runs, data sets, and operational records.
 - [Time MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/time) - Official reference server for time and timezone conversions.
 - [Todoist MCP](https://github.com/abhiz123/todoist-mcp-server) - MCP server for Todoist task management.
+- [Zapier MCP](https://github.com/zapier/mcp) - Zapier's official hosted MCP server for taking actions across thousands of connected apps.
 
 ## Media & Files
 
@@ -181,6 +186,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Alpha Vantage MCP](https://github.com/alphavantage/alpha_vantage_mcp) - Official Alpha Vantage MCP server for stock, forex, crypto, and economic data.
 - [Coinbase MCP](https://github.com/coinbase/agentkit) - Coinbase AgentKit with MCP server for crypto operations.
 - [FilingFirehose MCP](https://filingfirehose.com/mcp) - Hosted SEC EDGAR MCP for any US ticker: 8-K / 10-K / 10-Q / S-3 / 13D filings plus forensic risk scoring (LOW/MODERATE/ELEVATED/HIGH) and cyber-incident tracking.
+- [PayPal MCP](https://github.com/paypal/agent-toolkit) - PayPal's official agent toolkit, with MCP support for working with PayPal APIs.
 - [Statsnet](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`.
 - [Stripe MCP](https://github.com/stripe/agent-toolkit) - Stripe's AI agent toolkit with MCP server for payments.
 
@@ -228,6 +234,13 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [mcp-cli](https://github.com/wong2/mcp-cli) - CLI tool for testing and interacting with MCP servers.
 - [mcpx](https://github.com/punkpeye/mcp-proxy) - MCP proxy for debugging and logging server communications.
 - [Supergateway](https://github.com/supercorp-ai/supergateway) - Runs stdio MCP servers over SSE or Streamable HTTP.
+
+## Security
+
+- [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Scans MCP servers for potential threats and security findings.
+- [MCP Security Best Practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) - Official guidance on attacks against MCP implementations and how to mitigate them.
+- [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents, MCP servers and agent skills, formerly Invariant Labs' mcp-scan.
+- [ToolHive](https://github.com/stacklok/toolhive) - Runs each MCP server in an isolated container, with per-request access policy and audit logs.
 
 ## Tutorials & Guides
 
