@@ -81,6 +81,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Developer Tools
 
 - [Agent QA](https://github.com/vostride/agent-qa) - MCP tools to author, run, and inspect natural-language web, Android, and iOS tests, with source available under FSL-1.1-ALv2.
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform desktop mascot engine in Rust whose local stdio MCP server lets coding agents trigger pet reactions, speech bubbles, toys, and herds of up to eight pets.
 - [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Official MCP server for local filesystem operations.
 - [Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git) - Official MCP server for Git repository operations.
 - [GitHub MCP](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repos, issues, PRs, and code search.
@@ -95,6 +96,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Discord MCP](https://github.com/v-3/discordmcp) - MCP server for Discord bot operations and messaging.
 - [Microsoft Teams MCP](https://github.com/InditexTech/mcp-teams-server) - MCP server for reading, posting, and replying to Microsoft Teams messages.
 - [Poptin MCP](https://developers.poptin.com/docs/mcp) - Hosted MCP server for drafting email campaigns, reviewing popup and signup form performance, and building audience segments in Poptin.
+- [Revenue Scout MCP](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved social media leads and their original public posts through a scoped Revenue Scout connection.
 - [Slack MCP](https://github.com/korotovsky/slack-mcp-server) - MCP server for Slack workspaces, including channels, DMs, threads, and search.
 - [Twilio MCP](https://github.com/twilio-labs/mcp) - MCP server for Twilio SMS and communication APIs.
 
@@ -124,20 +126,25 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian) - MCP server for Obsidian vaults via the Local REST API plugin.
 - [Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp) - MCP server for Pinecone vector search.
 - [Qdrant MCP](https://github.com/qdrant/mcp-server-qdrant) - MCP server for Qdrant vector database operations.
+- [Ultra](https://github.com/ultramcp/ultra-plugins) - Hosted remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards within that person's workspace permissions.
 - [Weaviate MCP](https://github.com/weaviate/mcp-server-weaviate) - MCP server for Weaviate vector search engine.
 
 ## Data & Analytics
 
+- [Adspy](https://www.adspy.sh/) - Hosted MCP server for Claude, Claude Code and Codex that researches brands' public Meta and Google ads and organic TikTok, YouTube and Instagram posts, with counts and dates.
 - [BigQuery MCP](https://github.com/LucasHild/mcp-server-bigquery) - MCP server for Google BigQuery queries and dataset management.
 - [Databricks MCP](https://github.com/databrickslabs/mcp) - MCP servers from Databricks Labs for working with Databricks workspaces.
 - [Datacircle MCP](https://datacircle.dev) - Open MCP server, no key, that lists GTM APIs and searches their plans at api.datacircle.dev/mcp.
+- [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Query connected advertising and web analytics data to compare spend, conversions, and campaign performance across channels.
 - [Invokely MCP connector](https://github.com/estevecastells/invokely-mcp-connector) - Local stdio MCP connector for querying official statistics through Invokely's hosted service.
 - [Jupyter MCP](https://github.com/datalayer/jupyter-mcp-server) - MCP server for Jupyter notebook execution.
 - [Snowflake MCP](https://github.com/datawiz168/mcp-snowflake-service) - MCP server for Snowflake data warehouse operations.
+- [Telo Health by BlynkAI](https://telo.blynkai.app/) - Queries sleep, workouts, and readiness data synced from Apple Health through a hosted MCP server with OAuth.
 
 ## Productivity
 
 - [Apple Notes MCP](https://github.com/sirmews/apple-notes-mcp) - MCP server for reading and searching Apple Notes.
+- [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) - Official hosted MCP server for managing events, attendees, registrations, agendas, check-ins and payments on Eventtia, at https://connect-mcp.eventtia.com/mcp (OAuth).
 - [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Hosted MCP server for AI-moderated voice interviews with your own customers, at https://api.hifrank.ai/mcp (OAuth).
 - [Google Calendar MCP](https://github.com/nspady/google-calendar-mcp) - MCP server for Google Calendar events and scheduling.
 - [NotFair Google Ads MCP](https://github.com/nowork-studio/toprank) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose performance, recommend optimizations, and execute approved changes via the Google Ads API with a built-in human-approval gate.
@@ -150,6 +157,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 - [Cloudinary MCP](https://github.com/cloudinary/mcp-servers) - MCP servers for Cloudinary image and video management.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first CLI and MCP toolkit for composing, editing, generating, transcribing, and assembling videos from editable timelines.
+- [Vidmoat MCP](https://developer.vidmoat.com/developer) - Hosted remote MCP server for the Vidmoat AI video editor that lets Claude, ChatGPT and Cursor edit a real multi-track timeline, preview frames and render videos.
 
 ## Design & 3D
 
@@ -157,6 +165,8 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) - Free, source-available MCP server and agent skill that drives headless Blender to model, render and check parametric parts from plain-English specs, with STL and glTF export.
 - [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) - Provides Figma layout information to AI coding agents.
 - [Figma MCP](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server) - Figma's official MCP server for bringing design context into coding agents.
+- [Kite](https://kite.new/) - Hosted design MCP server (OAuth) that lets agents create and edit frames, text, components and auto layout on a canvas your team edits live.
+- [ThreeNative Asset MCP](https://github.com/ThreeNativeHQ/threenative-asset-mcp) - Experimental MCP server for AI agents to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB.
 - [ThreeNative Sculpt MCP](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp) - Twelve fail-closed MCP tools that guide and gate turning a reference image into user-owned procedural Three.js source.
 
 ## Finance & Payments
