@@ -52,7 +52,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Server Frameworks
 
-- [FastMCP](https://github.com/jlowin/fastmcp) - High-level Python framework for building MCP servers with minimal boilerplate.
+- [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers with minimal boilerplate.
 - [mcp-framework](https://github.com/QuantGeekDev/mcp-framework) - TypeScript framework for building MCP servers with decorators.
 - [Spring AI MCP](https://docs.spring.io/spring-ai/reference/api/mcp/mcp-overview.html) - Spring Boot integration for building MCP servers and clients in Java.
 
@@ -65,12 +65,12 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Neon MCP](https://github.com/neondatabase/mcp-server-neon) - MCP server for Neon serverless PostgreSQL — branches, queries, and management.
 - [Postgres MCP Pro](https://github.com/crystaldba/postgres-mcp) - MCP server for PostgreSQL with querying, schema inspection, and performance analysis.
 - [Redis MCP](https://github.com/redis/mcp-redis) - Official Redis MCP server for managing and searching data in Redis.
-- [Supabase MCP](https://github.com/supabase-community/supabase-mcp) - MCP server for Supabase — database, auth, storage, and edge functions.
+- [Supabase MCP](https://github.com/supabase/mcp) - MCP server for Supabase — database, auth, storage, and edge functions.
 
 ## Cloud & Infrastructure
 
 - [AWS MCP](https://github.com/awslabs/mcp) - Official AWS MCP servers for interacting with AWS services.
-- [Azure MCP](https://github.com/Azure/azure-mcp) - MCP server for Azure cloud services.
+- [Azure MCP](https://github.com/microsoft/mcp) - Microsoft's official MCP servers, including the Azure MCP Server for Azure cloud services.
 - [Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare) - MCP server for Cloudflare Workers, KV, R2, and D1.
 - [DigitalOcean MCP](https://github.com/digitalocean-labs/mcp-digitalocean) - MCP server for DigitalOcean infrastructure management.
 - [Docker MCP](https://github.com/ckreiling/mcp-server-docker) - MCP server for Docker container management.
@@ -93,7 +93,6 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Communication
 
 - [BulkPublish MCP](https://github.com/azeemkafridi/bulkpublish-api) - MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.
-- [Discord MCP](https://github.com/v-3/discordmcp) - MCP server for Discord bot operations and messaging.
 - [Microsoft Teams MCP](https://github.com/InditexTech/mcp-teams-server) - MCP server for reading, posting, and replying to Microsoft Teams messages.
 - [Poptin MCP](https://developers.poptin.com/docs/mcp) - Hosted MCP server for drafting email campaigns, reviewing popup and signup form performance, and building audience segments in Poptin.
 - [Revenue Scout MCP](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved social media leads and their original public posts through a scoped Revenue Scout connection.
@@ -104,25 +103,23 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Search & Web
 
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Official MCP server for the Brave Search API.
-- [Browserbase MCP](https://github.com/browserbase/mcp-server-browserbase) - MCP server for cloud browser sessions and web automation.
 - [CheapCarRent](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp) - Read-only MCP server for searching rental cars and listing pickup cities and airports over Streamable HTTP at https://cheapcarent.com/mcp.
 - [Exa MCP](https://github.com/exa-labs/exa-mcp-server) - MCP server for Exa neural search — semantic web search for AI.
 - [Fetch MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - Official MCP server for fetching and parsing web content.
-- [Firecrawl MCP](https://github.com/mendableai/firecrawl-mcp-server) - MCP server for Firecrawl web scraping and crawling.
+- [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) - MCP server for Firecrawl web scraping and crawling.
 - [Google Images MCP](https://apify.com/johnvc/google-images-api) - Hosted MCP endpoint on Apify that runs Google Images searches and returns image URLs with width and height, thumbnails, source site and page link as JSON over Streamable HTTP at https://mcp.apify.com/?tools=johnvc/google-images-api (Apify token required).
-- [Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol) - MCP server for Perplexity AI search.
+- [Perplexity MCP](https://github.com/perplexityai/modelcontextprotocol) - MCP server for Perplexity AI search.
 - [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) - Search peer-to-peer luxury, exotic, and EV rentals from independent hosts over Streamable HTTP at https://pocketdrives.ai/mcp with no auth.
 - [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) - MCP server for Tavily AI-optimized search.
 
 ## AI & LLM
 
-- [LangChain MCP](https://github.com/langchain-ai/langchain-mcp-adapters) - Adapters for using MCP tools with LangChain agents.
+- [LangChain MCP](https://github.com/langchain-ai/langchain/tree/master/libs/langchain_v1/langchain/mcp) - Built-in MCP support in LangChain (`langchain[mcp]`) for using MCP tools with LangChain agents.
 - [RunAPI MCP](https://github.com/runapi-ai/mcp) - MCP server for running AI image, video, music, speech, and LLM jobs through RunAPI.
 - [Sequential Thinking MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Official reference server for structured, step-by-step problem solving.
 
 ## Memory & Knowledge
 
-- [Chroma MCP](https://github.com/chroma-core/chroma-mcp) - MCP server for Chroma vector database.
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted knowledge store with lexical search and scoped, expiring grants over MCP.
 - [Memory MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Official reference server for persistent memory using a local knowledge graph.
 - [Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian) - MCP server for Obsidian vaults via the Local REST API plugin.
@@ -141,22 +138,19 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Query connected advertising and web analytics data to compare spend, conversions, and campaign performance across channels.
 - [Invokely MCP connector](https://github.com/estevecastells/invokely-mcp-connector) - Local stdio MCP connector for querying official statistics through Invokely's hosted service.
 - [Jupyter MCP](https://github.com/datalayer/jupyter-mcp-server) - MCP server for Jupyter notebook execution.
-- [Snowflake MCP](https://github.com/datawiz168/mcp-snowflake-service) - MCP server for Snowflake data warehouse operations.
 - [Telo Health by BlynkAI](https://telo.blynkai.app/) - Queries sleep, workouts, and readiness data synced from Apple Health through a hosted MCP server with OAuth.
 
 ## Productivity
 
-- [Apple Notes MCP](https://github.com/sirmews/apple-notes-mcp) - MCP server for reading and searching Apple Notes.
 - [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) - Official hosted MCP server for managing events, attendees, registrations, agendas, check-ins and payments on Eventtia, at https://connect-mcp.eventtia.com/mcp (OAuth).
 - [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Hosted MCP server for AI-moderated voice interviews with your own customers, at https://api.hifrank.ai/mcp (OAuth).
 - [Genaya Connect](https://developer.genaya.com/mcp) - Hosted MCP server (`https://api.genaya.com/mcp`, OAuth 2.1) for Genaya, an operations app for service businesses, that answers questions about appointments, clients, invoices, calls and tasks and prepares changes that run only after the member confirms them.
 - [Google Calendar MCP](https://github.com/nspady/google-calendar-mcp) - MCP server for Google Calendar events and scheduling.
-- [NotFair Google Ads MCP](https://github.com/nowork-studio/toprank) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose performance, recommend optimizations, and execute approved changes via the Google Ads API with a built-in human-approval gate.
 - [Notion MCP](https://github.com/makenotion/notion-mcp-server) - Notion's official MCP server for pages, databases, and search.
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) - Hosted MCP server for issues, projects, sprints, docs and files with workspace-scoped OAuth.
 - [Process Street MCP Server](https://github.com/process-street/process-street-mcp) - Official hosted MCP server for accessing Process Street workflows, tasks, runs, data sets, and operational records.
 - [Time MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/time) - Official reference server for time and timezone conversions.
-- [Todoist MCP](https://github.com/abhiz123/todoist-mcp-server) - MCP server for Todoist task management.
+- [Todoist MCP](https://github.com/todoist/todoist-mcp) - Todoist's official MCP server, hosted at https://ai.todoist.net/mcp, for reading and managing tasks and projects.
 
 ## Media & Files
 
@@ -182,13 +176,13 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Coinbase MCP](https://github.com/coinbase/agentkit) - Coinbase AgentKit with MCP server for crypto operations.
 - [FilingFirehose MCP](https://filingfirehose.com/mcp) - Hosted SEC EDGAR MCP for any US ticker: 8-K / 10-K / 10-Q / S-3 / 13D filings plus forensic risk scoring (LOW/MODERATE/ELEVATED/HIGH) and cyber-incident tracking.
 - [Statsnet](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`.
-- [Stripe MCP](https://github.com/stripe/agent-toolkit) - Stripe's AI agent toolkit with MCP server for payments.
+- [Stripe MCP](https://github.com/stripe/ai) - Stripe's AI agent toolkit with MCP server for payments.
 
 ## Monitoring & Observability
 
 - [Datadog MCP](https://github.com/datadog-labs/mcp-server) - Datadog Labs MCP server for querying Datadog observability data.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - MCP server for Grafana monitoring and visualization.
-- [Kilobat CLI](https://github.com/seifip/kilobat-cli) - Local macOS 14+ network diagnostics and per-app traffic monitoring exposed through stdio MCP and JSON.
+- [Kilobat CLI](https://github.com/72-Hands/kilobat-cli) - Local macOS 14+ network diagnostics and per-app traffic monitoring exposed through stdio MCP and JSON.
 - [Noveum](https://noveum.ai/en/mcp) - Hosted MCP server for AI traces, evaluation datasets, and model comparisons, with OAuth or Bearer API key authentication.
 - [Sentry MCP](https://mcp.sentry.dev/) - Sentry's official MCP server for error tracking and issue investigation.
 
@@ -207,7 +201,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Continue.dev](https://continue.dev/) - Open-source AI code assistant with MCP support for VS Code and JetBrains.
 - [Cursor](https://www.cursor.com/) - AI code editor with MCP client integration.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source AI agent for the terminal with MCP support.
-- [Genkit (Google)](https://github.com/firebase/genkit) - Google's AI framework with MCP plugin support.
+- [Genkit (Google)](https://github.com/genkit-ai/genkit) - Google's AI framework with MCP plugin support.
 - [Sourcegraph Cody](https://sourcegraph.com/cody) - AI coding assistant with MCP support for code understanding.
 - [VS Code](https://code.visualstudio.com/docs/agent-customization/mcp-servers) - Visual Studio Code's agent mode with GitHub Copilot supports MCP servers.
 - [Windsurf](https://windsurf.com/) - AI IDE with MCP support for enhanced coding.
