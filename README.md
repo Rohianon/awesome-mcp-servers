@@ -154,6 +154,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [NotFair Google Ads MCP](https://github.com/nowork-studio/toprank) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose performance, recommend optimizations, and execute approved changes via the Google Ads API with a built-in human-approval gate.
 - [Notion MCP](https://github.com/makenotion/notion-mcp-server) - Notion's official MCP server for pages, databases, and search.
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) - Hosted MCP server for issues, projects, sprints, docs and files with workspace-scoped OAuth.
+- [Process Street MCP Server](https://github.com/process-street/process-street-mcp) - Official hosted MCP server for accessing Process Street workflows, tasks, runs, data sets, and operational records.
 - [Time MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/time) - Official reference server for time and timezone conversions.
 - [Todoist MCP](https://github.com/abhiz123/todoist-mcp-server) - MCP server for Todoist task management.
 
