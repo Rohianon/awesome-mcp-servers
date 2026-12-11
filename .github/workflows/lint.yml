@@ -20,3 +20,10 @@ jobs:
           node-version: 22
       - name: Run awesome-lint
         run: npx --yes awesome-lint README.md
+
+  list-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check ordering, format, duplicates and tracking links
+        run: python3 scripts/check_list.py README.md
