@@ -151,6 +151,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Hosted MCP server for AI-moderated voice interviews with your own customers, at https://api.hifrank.ai/mcp (OAuth).
 - [Genaya Connect](https://developer.genaya.com/mcp) - Hosted MCP server (`https://api.genaya.com/mcp`, OAuth 2.1) for Genaya, an operations app for service businesses, that answers questions about appointments, clients, invoices, calls and tasks and prepares changes that run only after the member confirms them.
 - [Google Calendar MCP](https://github.com/nspady/google-calendar-mcp) - MCP server for Google Calendar events and scheduling.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Hosted MCP server for monitoring B2B conversations, scheduling approved LinkedIn posts, scoring prospects, and tracking sales opportunities through workspace OAuth.
 - [NotFair Google Ads MCP](https://github.com/nowork-studio/toprank) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose performance, recommend optimizations, and execute approved changes via the Google Ads API with a built-in human-approval gate.
 - [Notion MCP](https://github.com/makenotion/notion-mcp-server) - Notion's official MCP server for pages, databases, and search.
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) - Hosted MCP server for issues, projects, sprints, docs and files with workspace-scoped OAuth.
