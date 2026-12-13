@@ -92,6 +92,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Communication
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Apache-2.0 MCP server and collaboration protocol for cross-model AI coding agents (Claude Code, Codex, Gemini CLI, OpenClaw) to coordinate via shared channels, DMs, and peer code reviews.
 - [BulkPublish MCP](https://github.com/azeemkafridi/bulkpublish-api) - MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.
 - [Discord MCP](https://github.com/v-3/discordmcp) - MCP server for Discord bot operations and messaging.
 - [Microsoft Teams MCP](https://github.com/InditexTech/mcp-teams-server) - MCP server for reading, posting, and replying to Microsoft Teams messages.
