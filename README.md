@@ -188,6 +188,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Monitoring & Observability
 
+- [12happy MCP](https://github.com/12happyhq/12happy-mcp) - Stdio MCP server for 12happy uptime monitoring that creates, pauses and checks monitors, reads uptime reports, acknowledges incidents and starts maintenance windows, with a free-plan API key.
 - [Datadog MCP](https://github.com/datadog-labs/mcp-server) - Datadog Labs MCP server for querying Datadog observability data.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - MCP server for Grafana monitoring and visualization.
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) - Local macOS 14+ network diagnostics and per-app traffic monitoring exposed through stdio MCP and JSON.
