@@ -143,6 +143,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Jupyter MCP](https://github.com/datalayer/jupyter-mcp-server) - MCP server for Jupyter notebook execution.
 - [Snowflake MCP](https://github.com/datawiz168/mcp-snowflake-service) - MCP server for Snowflake data warehouse operations.
 - [Telo Health by BlynkAI](https://telo.blynkai.app/) - Queries sleep, workouts, and readiness data synced from Apple Health through a hosted MCP server with OAuth.
+- [Viewlify](https://viewlify.app/tiktok-data-api) - Hosted MCP server that finds TikTok videos beating their creator's usual views, plus trending videos, hashtags and sounds by niche, from public TikTok data.
 
 ## Productivity
 
