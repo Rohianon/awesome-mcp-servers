@@ -141,6 +141,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Query connected advertising and web analytics data to compare spend, conversions, and campaign performance across channels.
 - [Invokely MCP connector](https://github.com/estevecastells/invokely-mcp-connector) - Local stdio MCP connector for querying official statistics through Invokely's hosted service.
 - [Jupyter MCP](https://github.com/datalayer/jupyter-mcp-server) - MCP server for Jupyter notebook execution.
+- [Robot Speed](https://github.com/robot-speed/mcp) - Hosted MCP server for SEO audits, page speed, meta tags, broken links, keyword ideas and AI visibility, with a free endpoint that needs no account and is rate-limited and read-only.
 - [Snowflake MCP](https://github.com/datawiz168/mcp-snowflake-service) - MCP server for Snowflake data warehouse operations.
 - [Telo Health by BlynkAI](https://telo.blynkai.app/) - Queries sleep, workouts, and readiness data synced from Apple Health through a hosted MCP server with OAuth.
 
