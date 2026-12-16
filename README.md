@@ -89,6 +89,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Linear MCP](https://linear.app/docs/mcp) - Linear's official hosted MCP server for issue tracking and project management.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's MCP server for browser automation with Playwright.
 - [Postman MCP](https://github.com/postmanlabs/postman-mcp-server) - MCP server for Postman API testing and collections.
+- [Vodka GTA MCP](https://github.com/lpm-ai/vodkagta-mcp) - Local read-only MCP server for VODKA GTA 6 PC hardware compatibility checks, GPU guides, stutter troubleshooting, and frame-time analysis ([guide](https://vodkagta.com/tools/mcp-server)).
 
 ## Communication
 
