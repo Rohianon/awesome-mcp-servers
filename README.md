@@ -86,6 +86,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git) - Official MCP server for Git repository operations.
 - [GitHub MCP](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repos, issues, PRs, and code search.
 - [GitLab MCP](https://docs.gitlab.com/user/model_context_protocol/mcp_server/) - GitLab's official MCP server for working with GitLab projects.
+- [Kleap](https://github.com/kleaphq/cli) - Hosted MCP server that builds a live website or app from a plain-language description, then hosts it, with tools to edit, publish and check that the page is serving.
 - [Linear MCP](https://linear.app/docs/mcp) - Linear's official hosted MCP server for issue tracking and project management.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's MCP server for browser automation with Playwright.
 - [Postman MCP](https://github.com/postmanlabs/postman-mcp-server) - MCP server for Postman API testing and collections.
