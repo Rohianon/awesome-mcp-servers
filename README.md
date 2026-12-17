@@ -233,6 +233,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Tutorials & Guides
 
+- [Awesome MCP Servers (open-lists)](https://github.com/open-lists/awesome-mcp-servers) - Curated list of open-source MCP servers grouped by what they give an AI client access to.
 - [Awesome MCP Servers (punkpeye)](https://github.com/punkpeye/awesome-mcp-servers) - Another comprehensive collection of MCP servers.
 - [Claude Code MCP Docs](https://code.claude.com/docs/en/mcp) - Guide to connecting Claude Code to MCP servers.
 - [Hugging Face MCP Course](https://github.com/huggingface/mcp-course) - Free course on building and using MCP servers.
