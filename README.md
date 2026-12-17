@@ -188,6 +188,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Monitoring & Observability
 
+- [Agnost AI MCP](https://docs.agnost.ai/agnost-mcp-server) - Hosted MCP server for querying production AI agent conversations, tool-call failures, patterns, alerts and eval experiments, with OAuth sign-in.
 - [Datadog MCP](https://github.com/datadog-labs/mcp-server) - Datadog Labs MCP server for querying Datadog observability data.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - MCP server for Grafana monitoring and visualization.
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) - Local macOS 14+ network diagnostics and per-app traffic monitoring exposed through stdio MCP and JSON.
