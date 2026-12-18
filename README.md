@@ -221,6 +221,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Glama MCP Directory](https://glama.ai/mcp/servers) - Curated directory of MCP servers with categories.
 - [MCP.so](https://mcp.so/) - Directory and registry for discovering MCP servers.
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/) - Community-driven registry service for publicly available MCP servers.
+- [PlugMCP](https://plugmcp.ai/) - Directory of MCP servers and agent skills, with its own MCP server that lets an agent search the directory and get install configs for its client.
 - [Smithery](https://smithery.ai/) - Registry for discovering and installing MCP servers.
 
 ## Testing & Debugging
