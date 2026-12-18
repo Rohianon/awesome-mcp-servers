@@ -172,6 +172,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) - Free, source-available MCP server and agent skill that drives headless Blender to model, render and check parametric parts from plain-English specs, with STL and glTF export.
 - [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) - Provides Figma layout information to AI coding agents.
 - [Figma MCP](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server) - Figma's official MCP server for bringing design context into coding agents.
+- [Gelatin UI](https://gelatinui.com/docs/mcp-server) - Compare React controls, plan shadcn installs and check component usage over Streamable HTTP.
 - [Kite](https://kite.new/) - Hosted design MCP server (OAuth) that lets agents create and edit frames, text, components and auto layout on a canvas your team edits live.
 - [ThreeNative Asset MCP](https://github.com/ThreeNativeHQ/threenative-asset-mcp) - Experimental MCP server for AI agents to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB.
 - [ThreeNative Sculpt MCP](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp) - Twelve fail-closed MCP tools that guide and gate turning a reference image into user-owned procedural Three.js source.
