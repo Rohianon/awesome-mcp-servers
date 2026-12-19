@@ -94,6 +94,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 - [BulkPublish MCP](https://github.com/azeemkafridi/bulkpublish-api) - MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.
 - [Discord MCP](https://github.com/v-3/discordmcp) - MCP server for Discord bot operations and messaging.
+- [Fax for Agents MCP](https://github.com/faxforagents/mcp) - MCP server for sending and receiving faxes, with an exact quote and human approval before each send.
 - [Microsoft Teams MCP](https://github.com/InditexTech/mcp-teams-server) - MCP server for reading, posting, and replying to Microsoft Teams messages.
 - [Poptin MCP](https://developers.poptin.com/docs/mcp) - Hosted MCP server for drafting email campaigns, reviewing popup and signup form performance, and building audience segments in Poptin.
 - [Revenue Scout MCP](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved social media leads and their original public posts through a scoped Revenue Scout connection.
