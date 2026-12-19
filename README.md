@@ -118,6 +118,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 - [LangChain MCP](https://github.com/langchain-ai/langchain-mcp-adapters) - Adapters for using MCP tools with LangChain agents.
 - [RunAPI MCP](https://github.com/runapi-ai/mcp) - MCP server for running AI image, video, music, speech, and LLM jobs through RunAPI.
+- [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Discover models, prices and documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
 - [Sequential Thinking MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Official reference server for structured, step-by-step problem solving.
 
 ## Memory & Knowledge
