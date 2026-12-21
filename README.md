@@ -147,6 +147,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Productivity
 
 - [Apple Notes MCP](https://github.com/sirmews/apple-notes-mcp) - MCP server for reading and searching Apple Notes.
+- [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - AI business management software for trades, contractors and small businesses. Hosted MCP with OAuth.
 - [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) - Official hosted MCP server for managing events, attendees, registrations, agendas, check-ins and payments on Eventtia, at https://connect-mcp.eventtia.com/mcp (OAuth).
 - [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Hosted MCP server for AI-moderated voice interviews with your own customers, at https://api.hifrank.ai/mcp (OAuth).
 - [Genaya Connect](https://developer.genaya.com/mcp) - Hosted MCP server (`https://api.genaya.com/mcp`, OAuth 2.1) for Genaya, an operations app for service businesses, that answers questions about appointments, clients, invoices, calls and tasks and prepares changes that run only after the member confirms them.
