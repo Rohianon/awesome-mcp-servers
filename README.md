@@ -146,6 +146,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Productivity
 
+- [ALL AI FORMS](https://allaiforms.com) - Remote MCP server and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides.
 - [Apple Notes MCP](https://github.com/sirmews/apple-notes-mcp) - MCP server for reading and searching Apple Notes.
 - [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) - Official hosted MCP server for managing events, attendees, registrations, agendas, check-ins and payments on Eventtia, at https://connect-mcp.eventtia.com/mcp (OAuth).
 - [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Hosted MCP server for AI-moderated voice interviews with your own customers, at https://api.hifrank.ai/mcp (OAuth).
