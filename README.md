@@ -103,6 +103,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Search & Web
 
+- [AI Fusion One](https://theaiworldnetwork.com) - Remote Streamable HTTP MCP server and pay-per-call API with 366 live services for source-attributed company and product lookups, supplier verification, and public-data checks, with 3 free trial calls a day.
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Official MCP server for the Brave Search API.
 - [Browserbase MCP](https://github.com/browserbase/mcp-server-browserbase) - MCP server for cloud browser sessions and web automation.
 - [CheapCarRent](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp) - Read-only MCP server for searching rental cars and listing pickup cities and airports over Streamable HTTP at https://cheapcarent.com/mcp.
