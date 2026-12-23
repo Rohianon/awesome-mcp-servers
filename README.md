@@ -183,6 +183,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Read-only MCP server for Solana tokens: mint and freeze authority, holder concentration, liquidity, plus plain-English explanations for 50 Solana error codes.
 - [Coinbase MCP](https://github.com/coinbase/agentkit) - Coinbase AgentKit with MCP server for crypto operations.
 - [FilingFirehose MCP](https://filingfirehose.com/mcp) - Hosted SEC EDGAR MCP for any US ticker: 8-K / 10-K / 10-Q / S-3 / 13D filings plus forensic risk scoring (LOW/MODERATE/ELEVATED/HIGH) and cyber-incident tracking.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free hosted MCP server for live crypto news ranked by market impact, with search, topic pages, and a daily AI digest (no API key required).
 - [Statsnet](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`.
 - [Stripe MCP](https://github.com/stripe/agent-toolkit) - Stripe's AI agent toolkit with MCP server for payments.
 
