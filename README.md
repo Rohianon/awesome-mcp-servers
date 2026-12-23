@@ -8,7 +8,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 - [Official Resources](#official-resources)
 - [SDKs & Libraries](#sdks--libraries)
-- [Server Frameworks](#server-frameworks)
+- - [Server Frameworks](#server-frameworks)
 - [Database Servers](#database-servers)
 - [Cloud & Infrastructure](#cloud--infrastructure)
 - [Developer Tools](#developer-tools)
