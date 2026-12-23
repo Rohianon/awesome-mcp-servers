@@ -98,6 +98,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Poptin MCP](https://developers.poptin.com/docs/mcp) - Hosted MCP server for drafting email campaigns, reviewing popup and signup form performance, and building audience segments in Poptin.
 - [Revenue Scout MCP](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved social media leads and their original public posts through a scoped Revenue Scout connection.
 - [Slack MCP](https://github.com/korotovsky/slack-mcp-server) - MCP server for Slack workspaces, including channels, DMs, threads, and search.
+- [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp) - Hosted MCP server for finding images in a Sofia media library, scheduling social posts and comparing post performance.
 - [Transformer.gg](https://transformer.gg/) - Hosted MCP server for booking sponsored posts from X creators, at https://transformer.gg/mcp.
 - [Twilio MCP](https://github.com/twilio-labs/mcp) - MCP server for Twilio SMS and communication APIs.
 
