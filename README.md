@@ -124,6 +124,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 - [Chroma MCP](https://github.com/chroma-core/chroma-mcp) - MCP server for Chroma vector database.
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted knowledge store with lexical search and scoped, expiring grants over MCP.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Cloud memory shared across AI Agents such as Claude Code, Codex and Cursor through a stdio MCP server.
 - [Memory MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Official reference server for persistent memory using a local knowledge graph.
 - [Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian) - MCP server for Obsidian vaults via the Local REST API plugin.
 - [Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp) - MCP server for Pinecone vector search.
