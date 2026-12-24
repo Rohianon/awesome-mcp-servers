@@ -162,6 +162,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Media & Files
 
 - [Cloudinary MCP](https://github.com/cloudinary/mcp-servers) - MCP servers for Cloudinary image and video management.
+- [Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp) - Hosted remote MCP server (https://mcp.profilfoto-ki.de/mcp, no auth) that technically checks profile and job-application photos for resolution, aspect ratio, brightness, contrast and sharpness and returns a score, prioritised tips and crop recommendations.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first CLI and MCP toolkit for composing, editing, generating, transcribing, and assembling videos from editable timelines.
 - [Vidmoat MCP](https://developer.vidmoat.com/developer) - Hosted remote MCP server for the Vidmoat AI video editor that lets Claude, ChatGPT and Cursor edit a real multi-track timeline, preview frames and render videos.
 - [ViralForge](https://github.com/fendouai/ViralForge) - Analyze local video structure and export editable VFML projects through a local stdio MCP server.
