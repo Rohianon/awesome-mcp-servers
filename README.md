@@ -92,6 +92,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Communication
 
+- [Autotouch AI MCP](https://www.autotouch.ai/docs/api/connect-chatgpt-claude) - Hosted Streamable HTTP MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`, OAuth 2.1) for B2B sales research tables, 5-provider enrichment, multichannel sequences, tasks, and Attio/HubSpot sync.
 - [BulkPublish MCP](https://github.com/azeemkafridi/bulkpublish-api) - MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.
 - [Discord MCP](https://github.com/v-3/discordmcp) - MCP server for Discord bot operations and messaging.
 - [Microsoft Teams MCP](https://github.com/InditexTech/mcp-teams-server) - MCP server for reading, posting, and replying to Microsoft Teams messages.
