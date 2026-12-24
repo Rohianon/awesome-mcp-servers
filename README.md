@@ -143,6 +143,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Jupyter MCP](https://github.com/datalayer/jupyter-mcp-server) - MCP server for Jupyter notebook execution.
 - [Snowflake MCP](https://github.com/datawiz168/mcp-snowflake-service) - MCP server for Snowflake data warehouse operations.
 - [Telo Health by BlynkAI](https://telo.blynkai.app/) - Queries sleep, workouts, and readiness data synced from Apple Health through a hosted MCP server with OAuth.
+- [Tenderline.uk](https://tenderline.uk/ai-assistant) - Hosted read-only MCP server (`https://mcp.tenderline.uk/mcp`, Streamable HTTP, OAuth 2.1) for UK public procurement intelligence: search Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV codes, and review lot-level competition. Requires a Tenderline.uk account (Open: 25 req/day, 5 rows/list; Pro: 3,000 req/day).
 
 ## Productivity
 
