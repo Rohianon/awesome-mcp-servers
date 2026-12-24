@@ -77,6 +77,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Kubernetes MCP](https://github.com/strowk/mcp-k8s-go) - MCP server for Kubernetes cluster management and operations.
 - [Terraform MCP](https://github.com/hashicorp/terraform-mcp-server) - MCP server for Terraform infrastructure management.
 - [Vercel MCP Handler](https://github.com/vercel-labs/mcp-handler) - Adapter for deploying MCP servers on Vercel and Next.js.
+- [Apidly MCP](https://github.com/apidly-ltd/apidly-mcp) - MCP server for managing Apidly GPU servers and checking credit through the Apidly API.
 
 ## Developer Tools
 
