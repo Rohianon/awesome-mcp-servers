@@ -69,6 +69,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 ## Cloud & Infrastructure
 
+- [Apidly MCP](https://github.com/apidly-ltd/apidly-mcp) - MCP server for managing Apidly GPU servers and checking credit through the Apidly API.
 - [AWS MCP](https://github.com/awslabs/mcp) - Official AWS MCP servers for interacting with AWS services.
 - [Azure MCP](https://github.com/Azure/azure-mcp) - MCP server for Azure cloud services.
 - [Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare) - MCP server for Cloudflare Workers, KV, R2, and D1.
