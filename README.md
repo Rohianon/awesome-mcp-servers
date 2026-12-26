@@ -179,6 +179,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 ## Finance & Payments
 
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local CLI and stdio MCP payment runtime for AI agents (macOS Apple Silicon); direct transfers wait for owner approval in a terminal, x402 purchases run within an owner-set spending policy.
+- [AI K-Stock Data](https://aikstockdata.com/en/mcp) - Hosted remote MCP server with no API key that serves settled KOSPI, KOSDAQ and KONEX closing prices, DART filings with receipt times, and quarterly and provisional earnings for Korean listed companies.
 - [Alpha Vantage MCP](https://github.com/alphavantage/alpha_vantage_mcp) - Official Alpha Vantage MCP server for stock, forex, crypto, and economic data.
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Read-only MCP server for Solana tokens: mint and freeze authority, holder concentration, liquidity, plus plain-English explanations for 50 Solana error codes.
 - [Coinbase MCP](https://github.com/coinbase/agentkit) - Coinbase AgentKit with MCP server for crypto operations.
