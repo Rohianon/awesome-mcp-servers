@@ -163,6 +163,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 
 - [Cloudinary MCP](https://github.com/cloudinary/mcp-servers) - MCP servers for Cloudinary image and video management.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first CLI and MCP toolkit for composing, editing, generating, transcribing, and assembling videos from editable timelines.
+- [TranscriptFetch](https://transcriptfetch.com) - Hosted MCP server that returns timestamped transcripts of YouTube, TikTok and Instagram videos, transcribing the audio when captions are missing, over Streamable HTTP at https://transcriptfetch.com/mcp (OAuth or API key).
 - [Vidmoat MCP](https://developer.vidmoat.com/developer) - Hosted remote MCP server for the Vidmoat AI video editor that lets Claude, ChatGPT and Cursor edit a real multi-track timeline, preview frames and render videos.
 - [ViralForge](https://github.com/fendouai/ViralForge) - Analyze local video structure and export editable VFML projects through a local stdio MCP server.
 
