@@ -214,6 +214,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [VS Code](https://code.visualstudio.com/docs/agent-customization/mcp-servers) - Visual Studio Code's agent mode with GitHub Copilot supports MCP servers.
 - [Windsurf](https://windsurf.com/) - AI IDE with MCP support for enhanced coding.
 - [Zed](https://zed.dev/) - High-performance code editor with MCP integration.
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ## Gateways & Registries
 
