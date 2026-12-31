@@ -110,6 +110,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is an open 
 - [Fetch MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - Official MCP server for fetching and parsing web content.
 - [Firecrawl MCP](https://github.com/mendableai/firecrawl-mcp-server) - MCP server for Firecrawl web scraping and crawling.
 - [Google Images MCP](https://apify.com/johnvc/google-images-api) - Hosted MCP endpoint on Apify that runs Google Images searches and returns image URLs with width and height, thumbnails, source site and page link as JSON over Streamable HTTP at https://mcp.apify.com/?tools=johnvc/google-images-api (Apify token required).
+- [Jobs API](https://github.com/thejobsapi/mcp-server) - Search job postings by title, location and remote status with a keyless US sample.
 - [Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol) - MCP server for Perplexity AI search.
 - [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) - Search peer-to-peer luxury, exotic, and EV rentals from independent hosts over Streamable HTTP at https://pocketdrives.ai/mcp with no auth.
 - [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) - MCP server for Tavily AI-optimized search.
